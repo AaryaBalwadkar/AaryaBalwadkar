@@ -128,11 +128,7 @@
 ### Recent activity
 
 <!--START_SECTION:activity-->
-- 🔨 Pushed 1 commit(s) to [AaryaBalwadkar/cart-platform](https://github.com/AaryaBalwadkar/cart-platform) <sub>· Oct 26</sub>
-- 🎉 Created branch `main` in [AaryaBalwadkar/cart-platform](https://github.com/AaryaBalwadkar/cart-platform) <sub>· Oct 26</sub>
-- 🎉 Created branch `feature/SCRUM-1-feature-1` in [AaryaBalwadkar/paynotify-devops-lab](https://github.com/AaryaBalwadkar/paynotify-devops-lab) <sub>· Oct 26</sub>
-- 🎉 Created branch `update/CART-10-inventory` in [AaryaBalwadkar/cart-platform](https://github.com/AaryaBalwadkar/cart-platform) <sub>· Oct 26</sub>
-- 🎉 Created branch `release-cart-v1` in [AaryaBalwadkar/cart-platform](https://github.com/AaryaBalwadkar/cart-platform) <sub>· Oct 26</sub>
+- 📢 Open-sourced [AaryaBalwadkar/Shiksha-Sankalp-Version2](https://github.com/AaryaBalwadkar/Shiksha-Sankalp-Version2) <sub>· Nov 14</sub>
 <!--END_SECTION:activity-->
 
 ---
