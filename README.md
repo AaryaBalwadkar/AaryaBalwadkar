@@ -129,7 +129,6 @@
 
 <!--START_SECTION:activity-->
 - 🎉 Created branch `main` in [AaryaBalwadkar/sms-cleaner](https://github.com/AaryaBalwadkar/sms-cleaner) <sub>· Dec 07</sub>
-- 📢 Open-sourced [AaryaBalwadkar/Shiksha-Sankalp-Version2](https://github.com/AaryaBalwadkar/Shiksha-Sankalp-Version2) <sub>· Nov 14</sub>
 <!--END_SECTION:activity-->
 
 ---
